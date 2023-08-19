@@ -18,4 +18,6 @@ PROBLEMA:
 
 Nomes dos integrantes:
 
-Lucca Eiki Amarante Millian<br>Jõao Pedro de Souza
+Lucca Eiki Amarante Millian
+
+Jõao Pedro de Souza
